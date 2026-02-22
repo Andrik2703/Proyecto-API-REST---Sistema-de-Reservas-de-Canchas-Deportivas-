@@ -523,3 +523,47 @@ El sistema resuelve la gestión integral de reservas para canchas deportivas, pe
 ✅ **Relación 1:N**: User → Reservations  
 ✅ **Relación N:N**: User ↔ Field (a través de Reservation)  
 ✅ **Reglas de Integridad**: Unique constraints, check constraints, not null
+
+
+_____________________22/02/2026____________________________________________________________
+<img width="608" height="474" alt="image" src="https://github.com/user-attachments/assets/2ea7d41a-3cb1-498c-a53e-48de501522a3" />
+
+📋 Descripción
+API REST desarrollada con FastAPI para gestionar reservas de canchas deportivas (fútbol, tenis, básquet, etc.). Permite a los usuarios registrarse, autenticarse, consultar disponibilidad y realizar reservas.
+
+🚀 Características Principales
+✅ Autenticación de usuarios con JWT
+
+✅ Registro y login de usuarios
+
+✅ Gestión de canchas deportivas
+
+✅ Sistema de reservas (en desarrollo)
+
+✅ Documentación interactiva automática
+
+✅ Base de datos SQLite (desarrollo) / PostgreSQL (producción)
+
+🛠 Tecnologías Utilizadas
+Python 3.9+
+
+FastAPI - Framework web
+
+SQLAlchemy - ORM para base de datos
+
+Pydantic - Validación de datos
+
+JWT - Autenticación mediante tokens
+
+Bcrypt - Hashing de contraseñas
+
+SQLite - Base de datos (desarrollo)
+
+
+<img width="279" height="235" alt="image" src="https://github.com/user-attachments/assets/e70b7ec7-5c5f-40b8-a833-2746fd5040b3" />
+
+<img width="379" height="112" alt="image" src="https://github.com/user-attachments/assets/c5c0cb46-a674-4308-8f1f-b1f1688de75f" />
+
+<img width="595" height="493" alt="image" src="https://github.com/user-attachments/assets/95189fb6-bc7a-4bd7-8065-bebb86ea2e4d" />
+
+
